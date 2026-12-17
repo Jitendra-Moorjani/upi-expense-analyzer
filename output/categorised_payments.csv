@@ -1,0 +1,588 @@
+Date,Merchant,Category,Amount
+01-09-2026,Sri Balaji Provision Store,Groceries,92.00
+01-09-2026,Cult Fit,Health and fitness,1499.00
+01-09-2026,Bharath Tea Stall,Eating out,20.00
+01-09-2026,Indian Oil Outer Ring Rd,Fuel,400.00
+01-09-2026,Manjunath Vegetables,Groceries,76.00
+01-09-2026,Sri Balaji Provision Store,Groceries,194.00
+02-09-2026,Ramesh Kumar,Rent,16500.00
+02-09-2026,Bharath Tea Stall,Eating out,15.00
+03-09-2026,Bmrcl Namma Metro,Travel,54.00
+03-09-2026,Rapido,Travel,101.00
+03-09-2026,Bharath Tea Stall,Eating out,15.00
+03-09-2026,Bmrcl Namma Metro,Travel,60.00
+03-09-2026,Rapido,Travel,88.00
+03-09-2026,Rapido,Travel,63.00
+03-09-2026,Third Wave Coffee,Eating out,646.00
+03-09-2026,Sri Balaji Provision Store,Groceries,99.00
+03-09-2026,Rapido,Travel,151.00
+03-09-2026,Bmrcl Namma Metro,Travel,35.00
+03-09-2026,Saroja Devi,Uncategorised,5000.00
+03-09-2026,Sri Balaji Provision Store,Groceries,270.00
+04-09-2026,Bmrcl Namma Metro,Travel,60.00
+04-09-2026,Bharath Tea Stall,Eating out,20.00
+04-09-2026,Bharath Tea Stall,Eating out,15.00
+04-09-2026,Bmrcl Namma Metro,Travel,48.00
+04-09-2026,Bharath Tea Stall,Eating out,12.00
+04-09-2026,Flipkart,Shopping,1167.00
+05-09-2026,Blinkit,Groceries,93.00
+05-09-2026,Uber India,Travel,274.00
+05-09-2026,Bharath Tea Stall,Eating out,30.00
+05-09-2026,Bharath Tea Stall,Eating out,35.00
+05-09-2026,Bharath Tea Stall,Eating out,25.00
+05-09-2026,Swiggy,Food delivery,468.00
+05-09-2026,Amazon Pay,Shopping,1671.00
+05-09-2026,Uber India,Travel,206.00
+05-09-2026,Reliance Jio,Bills and recharge,349.00
+05-09-2026,Bharath Tea Stall,Eating out,20.00
+06-09-2026,Zomato Ltd,Food delivery,225.00
+06-09-2026,Apollo Pharmacy,Health and fitness,307.00
+06-09-2026,Bharath Tea Stall,Eating out,20.00
+06-09-2026,Sri Balaji Provision Store,Groceries,103.00
+06-09-2026,Ola Cabs,Travel,176.00
+07-09-2026,Bmrcl Namma Metro,Travel,48.00
+07-09-2026,Bharath Tea Stall,Eating out,12.00
+07-09-2026,Flipkart,Shopping,501.00
+07-09-2026,Act Fibernet,Bills and recharge,1059.00
+08-09-2026,Sri Balaji Provision Store,Groceries,147.00
+08-09-2026,Bmrcl Namma Metro,Travel,54.00
+08-09-2026,Bharath Tea Stall,Eating out,25.00
+08-09-2026,Bharath Tea Stall,Eating out,35.00
+08-09-2026,Blinkit,Groceries,411.00
+08-09-2026,Swiggy,Food delivery,151.00
+08-09-2026,Chaayos,Eating out,642.00
+09-09-2026,Bmrcl Namma Metro,Travel,60.00
+09-09-2026,Zomato Ltd,Food delivery,509.00
+09-09-2026,Vikram Reddy,Uncategorised,200.00
+09-09-2026,Rapido,Travel,145.00
+09-09-2026,Bigbasket,Groceries,1281.00
+09-09-2026,Bharath Tea Stall,Eating out,15.00
+09-09-2026,Sri Balaji Provision Store,Groceries,63.00
+09-09-2026,Swiggy,Food delivery,400.00
+09-09-2026,Rapido,Travel,118.00
+10-09-2026,Bmrcl Namma Metro,Travel,35.00
+10-09-2026,Blinkit,Groceries,449.00
+10-09-2026,Bmrcl Namma Metro,Travel,35.00
+10-09-2026,Zepto Marketplace,Groceries,344.00
+10-09-2026,Groww,Investments,5000.00
+10-09-2026,Chaayos,Eating out,296.00
+10-09-2026,Zomato Ltd,Food delivery,366.00
+10-09-2026,Rapido,Travel,70.00
+10-09-2026,Bharath Tea Stall,Eating out,35.00
+10-09-2026,Amazon Pay,Shopping,485.00
+10-09-2026,Swiggy,Food delivery,242.00
+10-09-2026,Bharath Tea Stall,Eating out,20.00
+10-09-2026,Bharath Tea Stall,Eating out,20.00
+11-09-2026,Bmrcl Namma Metro,Travel,54.00
+11-09-2026,Swiggy,Food delivery,438.00
+11-09-2026,Swiggy,Food delivery,294.00
+11-09-2026,Swiggy,Food delivery,401.00
+11-09-2026,Manjunath Vegetables,Groceries,143.00
+11-09-2026,Bmrcl Namma Metro,Travel,60.00
+11-09-2026,Blinkit,Groceries,382.00
+12-09-2026,Swiggy,Food delivery,334.00
+12-09-2026,Manjunath Vegetables,Groceries,201.00
+12-09-2026,Hp Petrol Pump Hsr,Fuel,300.00
+12-09-2026,Uber India,Travel,406.00
+12-09-2026,Manjunath Vegetables,Groceries,61.00
+12-09-2026,Sri Balaji Provision Store,Groceries,316.00
+12-09-2026,Bmrcl Namma Metro,Travel,60.00
+12-09-2026,Bharath Tea Stall,Eating out,25.00
+13-09-2026,Sri Balaji Provision Store,Groceries,305.00
+13-09-2026,Zepto Marketplace,Groceries,419.00
+13-09-2026,Uber India,Travel,287.00
+13-09-2026,Bescom,Bills and recharge,1130.00
+13-09-2026,Bmrcl Namma Metro,Travel,60.00
+13-09-2026,Adyar Ananda Bhavan A2B,Eating out,256.00
+14-09-2026,Chaayos,Eating out,462.00
+14-09-2026,Uber India,Travel,593.00
+14-09-2026,Bmrcl Namma Metro,Travel,35.00
+14-09-2026,Bmrcl Namma Metro,Travel,42.00
+15-09-2026,Bharath Tea Stall,Eating out,20.00
+15-09-2026,Bharath Tea Stall,Eating out,30.00
+15-09-2026,Swiggy,Food delivery,474.00
+15-09-2026,Amazon Pay,Shopping,314.00
+15-09-2026,Swiggy,Food delivery,499.00
+16-09-2026,Bmrcl Namma Metro,Travel,42.00
+16-09-2026,Bharath Tea Stall,Eating out,25.00
+16-09-2026,Manjunath Vegetables,Groceries,162.00
+16-09-2026,Rapido,Travel,147.00
+16-09-2026,Bmrcl Namma Metro,Travel,48.00
+17-09-2026,Rapido,Travel,38.00
+17-09-2026,Arjun Nair,Uncategorised,650.00
+17-09-2026,Zepto Marketplace,Groceries,173.00
+17-09-2026,Blinkit,Groceries,190.00
+17-09-2026,Blinkit,Groceries,337.00
+18-09-2026,Swiggy,Food delivery,432.00
+18-09-2026,Rapido,Travel,155.00
+18-09-2026,Bwssb,Bills and recharge,377.00
+18-09-2026,Netflix,Entertainment,199.00
+19-09-2026,Blinkit,Groceries,287.00
+19-09-2026,Rapido,Travel,111.00
+19-09-2026,Truffles,Eating out,181.00
+19-09-2026,Blinkit,Groceries,449.00
+19-09-2026,Rapido,Travel,93.00
+19-09-2026,Meesho,Shopping,541.00
+19-09-2026,Bharath Tea Stall,Eating out,20.00
+19-09-2026,Bmrcl Namma Metro,Travel,60.00
+19-09-2026,Bharath Tea Stall,Eating out,12.00
+19-09-2026,Zomato Ltd,Food delivery,189.00
+20-09-2026,Rapido,Travel,44.00
+20-09-2026,Rapido,Travel,103.00
+20-09-2026,Priya Sharma,Uncategorised,300.00
+20-09-2026,Rapido,Travel,57.00
+20-09-2026,Adyar Ananda Bhavan A2B,Eating out,579.00
+20-09-2026,Zomato Ltd,Food delivery,224.00
+20-09-2026,Swiggy,Food delivery,251.00
+20-09-2026,Rapido,Travel,99.00
+21-09-2026,Bmrcl Namma Metro,Travel,54.00
+21-09-2026,Sri Balaji Provision Store,Groceries,272.00
+21-09-2026,Swiggy,Food delivery,395.00
+21-09-2026,Bharath Tea Stall,Eating out,12.00
+22-09-2026,Bmrcl Namma Metro,Travel,35.00
+22-09-2026,Spotify India,Entertainment,119.00
+22-09-2026,Truffles,Eating out,386.00
+22-09-2026,Manjunath Vegetables,Groceries,131.00
+22-09-2026,Bharath Tea Stall,Eating out,40.00
+22-09-2026,Bharath Tea Stall,Eating out,12.00
+23-09-2026,Avenue Supermarts Dmart,Groceries,2049.00
+23-09-2026,Rapido,Travel,69.00
+23-09-2026,Bmrcl Namma Metro,Travel,42.00
+23-09-2026,Bharath Tea Stall,Eating out,25.00
+23-09-2026,Rapido,Travel,60.00
+24-09-2026,Bharath Tea Stall,Eating out,20.00
+24-09-2026,Bharath Tea Stall,Eating out,12.00
+24-09-2026,Zomato Ltd,Food delivery,308.00
+24-09-2026,Bmrcl Namma Metro,Travel,30.00
+24-09-2026,Hp Petrol Pump Hsr,Fuel,400.00
+25-09-2026,Pvr Inox,Entertainment,887.00
+25-09-2026,Apollo Pharmacy,Health and fitness,858.00
+25-09-2026,Decathlon Sports,Shopping,1157.00
+25-09-2026,Bharath Tea Stall,Eating out,20.00
+25-09-2026,Manjunath Vegetables,Groceries,226.00
+25-09-2026,Bharath Tea Stall,Eating out,20.00
+25-09-2026,Bmrcl Namma Metro,Travel,42.00
+25-09-2026,Rapido,Travel,121.00
+26-09-2026,Manjunath Vegetables,Groceries,176.00
+26-09-2026,Rapido,Travel,138.00
+26-09-2026,Manjunath Vegetables,Groceries,198.00
+27-09-2026,Swiggy,Food delivery,420.00
+27-09-2026,Ola Cabs,Travel,167.00
+27-09-2026,Sri Balaji Provision Store,Groceries,77.00
+27-09-2026,Manjunath Vegetables,Groceries,76.00
+27-09-2026,Blinkit,Groceries,375.00
+27-09-2026,Blinkit,Groceries,148.00
+27-09-2026,Rapido,Travel,99.00
+27-09-2026,Bharath Tea Stall,Eating out,20.00
+28-09-2026,Bmrcl Namma Metro,Travel,60.00
+28-09-2026,Bharath Tea Stall,Eating out,30.00
+28-09-2026,Rapido,Travel,98.00
+28-09-2026,Bmrcl Namma Metro,Travel,48.00
+28-09-2026,Blinkit,Groceries,187.00
+28-09-2026,Swiggy,Food delivery,251.00
+28-09-2026,Bmrcl Namma Metro,Travel,54.00
+28-09-2026,Bharath Tea Stall,Eating out,20.00
+29-09-2026,Bharath Tea Stall,Eating out,25.00
+29-09-2026,Manjunath Vegetables,Groceries,71.00
+29-09-2026,Bmrcl Namma Metro,Travel,30.00
+29-09-2026,Bharath Tea Stall,Eating out,12.00
+29-09-2026,Rapido,Travel,75.00
+30-09-2026,Swiggy,Food delivery,399.00
+30-09-2026,Sri Balaji Provision Store,Groceries,49.00
+30-09-2026,Blinkit,Groceries,366.00
+01-10-2026,Rapido,Travel,44.00
+01-10-2026,Amazon Pay,Shopping,367.00
+01-10-2026,Amazon Pay,Shopping,1722.00
+01-10-2026,Swiggy,Food delivery,307.00
+01-10-2026,Blinkit,Groceries,117.00
+01-10-2026,Swiggy,Food delivery,360.00
+01-10-2026,Cult Fit,Health and fitness,1499.00
+01-10-2026,Swiggy,Food delivery,510.00
+01-10-2026,Zepto Marketplace,Groceries,462.00
+01-10-2026,Sri Balaji Provision Store,Groceries,36.00
+01-10-2026,Zepto Marketplace,Groceries,327.00
+02-10-2026,Truffles,Eating out,529.00
+02-10-2026,Bharath Tea Stall,Eating out,15.00
+02-10-2026,Bmrcl Namma Metro,Travel,30.00
+02-10-2026,Ramesh Kumar,Rent,16500.00
+02-10-2026,Rapido,Travel,113.00
+02-10-2026,Sri Balaji Provision Store,Groceries,131.00
+02-10-2026,Swiggy,Food delivery,297.00
+02-10-2026,Bookmyshow,Entertainment,352.00
+02-10-2026,Swiggy,Food delivery,231.00
+02-10-2026,Blinkit,Groceries,135.00
+02-10-2026,Bharath Tea Stall,Eating out,30.00
+03-10-2026,Chaayos,Eating out,808.00
+03-10-2026,Rapido,Travel,38.00
+03-10-2026,Manjunath Vegetables,Groceries,83.00
+03-10-2026,Bmrcl Namma Metro,Travel,42.00
+03-10-2026,Swiggy,Food delivery,443.00
+03-10-2026,Saroja Devi,Uncategorised,5000.00
+03-10-2026,Rapido,Travel,58.00
+03-10-2026,Bmrcl Namma Metro,Travel,30.00
+04-10-2026,Bharath Tea Stall,Eating out,15.00
+04-10-2026,Adyar Ananda Bhavan A2B,Eating out,236.00
+04-10-2026,Sri Balaji Provision Store,Groceries,347.00
+04-10-2026,Bharath Tea Stall,Eating out,15.00
+04-10-2026,Zepto Marketplace,Groceries,316.00
+04-10-2026,Bharath Tea Stall,Eating out,25.00
+05-10-2026,Swiggy,Food delivery,516.00
+05-10-2026,Manjunath Vegetables,Groceries,182.00
+05-10-2026,Manjunath Vegetables,Groceries,215.00
+05-10-2026,Bharath Tea Stall,Eating out,12.00
+05-10-2026,Sri Balaji Provision Store,Groceries,227.00
+05-10-2026,Rapido,Travel,77.00
+05-10-2026,Rapido,Travel,119.00
+05-10-2026,Zomato Ltd,Food delivery,424.00
+05-10-2026,Sri Balaji Provision Store,Groceries,181.00
+06-10-2026,Bharath Tea Stall,Eating out,20.00
+06-10-2026,Swiggy,Food delivery,432.00
+06-10-2026,Swiggy,Food delivery,536.00
+06-10-2026,Swiggy,Food delivery,521.00
+06-10-2026,Blinkit,Groceries,418.00
+06-10-2026,Swiggy,Food delivery,634.00
+06-10-2026,Indian Oil Outer Ring Rd,Fuel,400.00
+06-10-2026,Meesho,Shopping,392.00
+07-10-2026,Rapido,Travel,95.00
+07-10-2026,Bharath Tea Stall,Eating out,25.00
+07-10-2026,Bharath Tea Stall,Eating out,30.00
+07-10-2026,Bharath Tea Stall,Eating out,20.00
+07-10-2026,Lakshmi Medicals,Health and fitness,297.00
+07-10-2026,Hp Petrol Pump Hsr,Fuel,500.00
+07-10-2026,Bmrcl Namma Metro,Travel,30.00
+08-10-2026,Blinkit,Groceries,91.00
+08-10-2026,Manjunath Vegetables,Groceries,235.00
+08-10-2026,Act Fibernet,Bills and recharge,1059.00
+08-10-2026,Sri Balaji Provision Store,Groceries,317.00
+08-10-2026,Bharath Tea Stall,Eating out,20.00
+08-10-2026,Bharath Tea Stall,Eating out,15.00
+08-10-2026,Reliance Jio,Bills and recharge,349.00
+09-10-2026,Bmrcl Namma Metro,Travel,48.00
+09-10-2026,Bharath Tea Stall,Eating out,12.00
+09-10-2026,Bharath Tea Stall,Eating out,20.00
+09-10-2026,Bharath Tea Stall,Eating out,40.00
+09-10-2026,Rapido,Travel,98.00
+10-10-2026,Bharath Tea Stall,Eating out,12.00
+10-10-2026,Zomato Ltd,Food delivery,471.00
+10-10-2026,Groww,Investments,5000.00
+10-10-2026,Sri Balaji Provision Store,Groceries,128.00
+10-10-2026,Blinkit,Groceries,359.00
+10-10-2026,Rapido,Travel,117.00
+11-10-2026,Uber India,Travel,445.00
+11-10-2026,Blinkit,Groceries,377.00
+11-10-2026,Bmrcl Namma Metro,Travel,60.00
+11-10-2026,Swiggy,Food delivery,435.00
+11-10-2026,Bmrcl Namma Metro,Travel,60.00
+11-10-2026,Adyar Ananda Bhavan A2B,Eating out,165.00
+11-10-2026,Bmrcl Namma Metro,Travel,60.00
+11-10-2026,Swiggy,Food delivery,464.00
+11-10-2026,Zomato Ltd,Food delivery,298.00
+12-10-2026,Bmrcl Namma Metro,Travel,48.00
+12-10-2026,Flipkart,Shopping,963.00
+12-10-2026,Bharath Tea Stall,Eating out,15.00
+12-10-2026,Blinkit,Groceries,135.00
+12-10-2026,Blinkit,Groceries,174.00
+12-10-2026,Adyar Ananda Bhavan A2B,Eating out,214.00
+13-10-2026,Swiggy,Food delivery,377.00
+13-10-2026,Bharath Tea Stall,Eating out,40.00
+13-10-2026,Uber India,Travel,562.00
+13-10-2026,Swiggy,Food delivery,353.00
+13-10-2026,Bharath Tea Stall,Eating out,30.00
+13-10-2026,Bharath Tea Stall,Eating out,15.00
+13-10-2026,Rapido,Travel,73.00
+14-10-2026,Rapido,Travel,75.00
+14-10-2026,Irctc,Travel,1845.00
+14-10-2026,Swiggy,Food delivery,328.00
+14-10-2026,Rapido,Travel,102.00
+14-10-2026,Bharath Tea Stall,Eating out,30.00
+15-10-2026,Priya Sharma,Uncategorised,900.00
+15-10-2026,Bwssb,Bills and recharge,412.00
+15-10-2026,Bescom,Bills and recharge,1354.00
+15-10-2026,Bmrcl Namma Metro,Travel,48.00
+15-10-2026,Bmrcl Namma Metro,Travel,30.00
+15-10-2026,Redbus,Travel,1260.00
+15-10-2026,Bharath Tea Stall,Eating out,25.00
+15-10-2026,Bmrcl Namma Metro,Travel,54.00
+15-10-2026,Manjunath Vegetables,Groceries,86.00
+16-10-2026,Bmrcl Namma Metro,Travel,42.00
+16-10-2026,Sri Balaji Provision Store,Groceries,229.00
+16-10-2026,Myntra,Shopping,3499.00
+16-10-2026,Bharath Tea Stall,Eating out,15.00
+16-10-2026,Rapido,Travel,87.00
+16-10-2026,Rapido,Travel,84.00
+17-10-2026,Amazon Pay,Shopping,4299.00
+17-10-2026,Uber India,Travel,188.00
+17-10-2026,Uber India,Travel,583.00
+17-10-2026,Bharath Tea Stall,Eating out,15.00
+17-10-2026,Bharath Tea Stall,Eating out,30.00
+17-10-2026,Manjunath Vegetables,Groceries,182.00
+17-10-2026,Swiggy,Food delivery,401.00
+17-10-2026,Bmrcl Namma Metro,Travel,30.00
+18-10-2026,Arjun Nair,Uncategorised,600.00
+18-10-2026,Netflix,Entertainment,199.00
+18-10-2026,Sri Balaji Provision Store,Groceries,162.00
+18-10-2026,Amazon Pay,Shopping,1847.00
+18-10-2026,Bharath Tea Stall,Eating out,12.00
+18-10-2026,Zepto Marketplace,Groceries,372.00
+18-10-2026,Decathlon Sports,Shopping,1999.00
+19-10-2026,Sri Balaji Provision Store,Groceries,67.00
+19-10-2026,Rapido,Travel,138.00
+19-10-2026,Bmrcl Namma Metro,Travel,30.00
+20-10-2026,Sri Balaji Provision Store,Groceries,368.00
+20-10-2026,Manjunath Vegetables,Groceries,74.00
+20-10-2026,Sri Balaji Provision Store,Groceries,308.00
+20-10-2026,Mtr Restaurant,Eating out,734.00
+20-10-2026,Ola Cabs,Travel,223.00
+20-10-2026,Apollo Pharmacy,Health and fitness,504.00
+20-10-2026,Bharath Tea Stall,Eating out,20.00
+20-10-2026,Bmrcl Namma Metro,Travel,35.00
+20-10-2026,Rapido,Travel,45.00
+20-10-2026,Swiggy,Food delivery,442.00
+21-10-2026,Swiggy,Food delivery,431.00
+21-10-2026,Manjunath Vegetables,Groceries,135.00
+21-10-2026,Bharath Tea Stall,Eating out,25.00
+21-10-2026,Bharath Tea Stall,Eating out,15.00
+21-10-2026,Manjunath Vegetables,Groceries,121.00
+21-10-2026,Bigbasket,Groceries,1596.00
+21-10-2026,Bharath Tea Stall,Eating out,12.00
+21-10-2026,Bharath Tea Stall,Eating out,40.00
+21-10-2026,Hp Petrol Pump Hsr,Fuel,300.00
+22-10-2026,Flipkart,Shopping,1186.00
+22-10-2026,Manjunath Vegetables,Groceries,229.00
+22-10-2026,Bharath Tea Stall,Eating out,15.00
+22-10-2026,Bharath Tea Stall,Eating out,15.00
+22-10-2026,Sri Balaji Provision Store,Groceries,243.00
+22-10-2026,Spotify India,Entertainment,119.00
+23-10-2026,Rapido,Travel,107.00
+23-10-2026,Swiggy,Food delivery,520.00
+23-10-2026,Bmrcl Namma Metro,Travel,48.00
+23-10-2026,Blinkit,Groceries,246.00
+23-10-2026,Avenue Supermarts Dmart,Groceries,2640.00
+24-10-2026,Third Wave Coffee,Eating out,521.00
+24-10-2026,Swiggy,Food delivery,207.00
+24-10-2026,Bharath Tea Stall,Eating out,25.00
+24-10-2026,Rapido,Travel,53.00
+24-10-2026,Blinkit,Groceries,364.00
+24-10-2026,Truffles,Eating out,168.00
+25-10-2026,Bharath Tea Stall,Eating out,15.00
+25-10-2026,Ola Cabs,Travel,407.00
+25-10-2026,Bmrcl Namma Metro,Travel,35.00
+25-10-2026,Rapido,Travel,134.00
+25-10-2026,Swiggy,Food delivery,518.00
+27-10-2026,Truffles,Eating out,267.00
+27-10-2026,Blinkit,Groceries,138.00
+28-10-2026,Bmrcl Namma Metro,Travel,35.00
+28-10-2026,Sri Balaji Provision Store,Groceries,93.00
+28-10-2026,Blinkit,Groceries,450.00
+28-10-2026,Rapido,Travel,118.00
+28-10-2026,Swiggy,Food delivery,245.00
+29-10-2026,Vikram Reddy,Uncategorised,1050.00
+29-10-2026,Rapido,Travel,136.00
+29-10-2026,Bharath Tea Stall,Eating out,20.00
+29-10-2026,Bmrcl Namma Metro,Travel,54.00
+29-10-2026,Swiggy,Food delivery,519.00
+29-10-2026,Rapido,Travel,56.00
+30-10-2026,Bharath Tea Stall,Eating out,35.00
+30-10-2026,Bmrcl Namma Metro,Travel,35.00
+30-10-2026,Uber India,Travel,385.00
+30-10-2026,Bharath Tea Stall,Eating out,40.00
+31-10-2026,Blinkit,Groceries,169.00
+31-10-2026,Sri Balaji Provision Store,Groceries,220.00
+31-10-2026,Blinkit,Groceries,219.00
+31-10-2026,Rapido,Travel,47.00
+31-10-2026,Manjunath Vegetables,Groceries,197.00
+31-10-2026,Swiggy,Food delivery,239.00
+31-10-2026,Bmrcl Namma Metro,Travel,30.00
+01-11-2026,Cult Fit,Health and fitness,1499.00
+01-11-2026,Rapido,Travel,159.00
+01-11-2026,Vikram Reddy,Uncategorised,200.00
+01-11-2026,Swiggy,Food delivery,243.00
+02-11-2026,Uber India,Travel,519.00
+02-11-2026,Amazon Pay,Shopping,764.00
+02-11-2026,Bharath Tea Stall,Eating out,20.00
+02-11-2026,Rapido,Travel,117.00
+02-11-2026,Bharath Tea Stall,Eating out,35.00
+02-11-2026,Bharath Tea Stall,Eating out,12.00
+02-11-2026,Ramesh Kumar,Rent,16500.00
+03-11-2026,Saroja Devi,Uncategorised,5000.00
+03-11-2026,Bmrcl Namma Metro,Travel,60.00
+03-11-2026,Bharath Tea Stall,Eating out,25.00
+03-11-2026,Sri Balaji Provision Store,Groceries,104.00
+03-11-2026,Bmrcl Namma Metro,Travel,35.00
+03-11-2026,Bmrcl Namma Metro,Travel,60.00
+03-11-2026,Bmrcl Namma Metro,Travel,30.00
+03-11-2026,Swiggy,Food delivery,359.00
+04-11-2026,Bharath Tea Stall,Eating out,30.00
+04-11-2026,Rapido,Travel,73.00
+04-11-2026,Third Wave Coffee,Eating out,599.00
+04-11-2026,Zomato Ltd,Food delivery,399.00
+05-11-2026,Reliance Jio,Bills and recharge,349.00
+05-11-2026,Indian Oil Outer Ring Rd,Fuel,600.00
+05-11-2026,Bharath Tea Stall,Eating out,25.00
+05-11-2026,Adyar Ananda Bhavan A2B,Eating out,836.00
+05-11-2026,Manjunath Vegetables,Groceries,96.00
+05-11-2026,Bharath Tea Stall,Eating out,25.00
+05-11-2026,Rapido,Travel,83.00
+06-11-2026,Sneha Iyer,Uncategorised,850.00
+06-11-2026,Sri Balaji Provision Store,Groceries,154.00
+06-11-2026,Sri Balaji Provision Store,Groceries,320.00
+06-11-2026,Swiggy,Food delivery,437.00
+06-11-2026,Irctc,Travel,1845.00
+06-11-2026,Swiggy,Food delivery,375.00
+06-11-2026,Rapido,Travel,41.00
+06-11-2026,Zepto Marketplace,Groceries,230.00
+06-11-2026,Bharath Tea Stall,Eating out,20.00
+07-11-2026,Act Fibernet,Bills and recharge,1059.00
+07-11-2026,Manjunath Vegetables,Groceries,203.00
+07-11-2026,Apollo Pharmacy,Health and fitness,795.00
+07-11-2026,Bharath Tea Stall,Eating out,40.00
+07-11-2026,Bmrcl Namma Metro,Travel,54.00
+07-11-2026,Bharath Tea Stall,Eating out,12.00
+07-11-2026,Bmrcl Namma Metro,Travel,30.00
+07-11-2026,Bharath Tea Stall,Eating out,20.00
+07-11-2026,Swiggy,Food delivery,279.00
+08-11-2026,Manjunath Vegetables,Groceries,211.00
+08-11-2026,Blinkit,Groceries,249.00
+08-11-2026,Bharath Tea Stall,Eating out,40.00
+08-11-2026,Uber India,Travel,208.00
+08-11-2026,Bharath Tea Stall,Eating out,35.00
+08-11-2026,Rapido,Travel,113.00
+08-11-2026,Third Wave Coffee,Eating out,867.00
+08-11-2026,Rapido,Travel,116.00
+08-11-2026,Bharath Tea Stall,Eating out,40.00
+08-11-2026,Bmrcl Namma Metro,Travel,42.00
+09-11-2026,Sri Balaji Provision Store,Groceries,43.00
+09-11-2026,Manjunath Vegetables,Groceries,227.00
+09-11-2026,Blinkit,Groceries,205.00
+09-11-2026,Swiggy,Food delivery,209.00
+10-11-2026,Pvr Inox,Entertainment,633.00
+10-11-2026,Meesho,Shopping,474.00
+10-11-2026,Swiggy,Food delivery,367.00
+10-11-2026,Swiggy,Food delivery,441.00
+10-11-2026,Groww,Investments,5000.00
+10-11-2026,Mtr Restaurant,Eating out,653.00
+11-11-2026,Bharath Tea Stall,Eating out,35.00
+11-11-2026,Bharath Tea Stall,Eating out,15.00
+11-11-2026,Blinkit,Groceries,440.00
+11-11-2026,Bharath Tea Stall,Eating out,40.00
+11-11-2026,Zepto Marketplace,Groceries,459.00
+11-11-2026,Bharath Tea Stall,Eating out,30.00
+11-11-2026,Swiggy,Food delivery,434.00
+11-11-2026,Rapido,Travel,136.00
+12-11-2026,Rapido,Travel,165.00
+12-11-2026,Rapido,Travel,132.00
+12-11-2026,Sri Balaji Provision Store,Groceries,100.00
+12-11-2026,Zomato Ltd,Food delivery,359.00
+13-11-2026,Hp Petrol Pump Hsr,Fuel,500.00
+13-11-2026,Sri Balaji Provision Store,Groceries,361.00
+13-11-2026,Rapido,Travel,108.00
+13-11-2026,Bharath Tea Stall,Eating out,40.00
+13-11-2026,Zepto Marketplace,Groceries,214.00
+13-11-2026,Bharath Tea Stall,Eating out,35.00
+13-11-2026,Ola Cabs,Travel,322.00
+13-11-2026,Sri Balaji Provision Store,Groceries,138.00
+13-11-2026,Uber India,Travel,231.00
+14-11-2026,Bescom,Bills and recharge,1315.00
+14-11-2026,Swiggy,Food delivery,459.00
+14-11-2026,Bharath Tea Stall,Eating out,40.00
+14-11-2026,Arjun Nair,Uncategorised,700.00
+14-11-2026,Rapido,Travel,83.00
+15-11-2026,Bharath Tea Stall,Eating out,15.00
+15-11-2026,Uber India,Travel,634.00
+15-11-2026,Bmrcl Namma Metro,Travel,54.00
+15-11-2026,Bharath Tea Stall,Eating out,25.00
+15-11-2026,Bwssb,Bills and recharge,318.00
+15-11-2026,Uber India,Travel,224.00
+15-11-2026,Swiggy,Food delivery,437.00
+15-11-2026,Bharath Tea Stall,Eating out,25.00
+15-11-2026,Amazon Pay,Shopping,1429.00
+15-11-2026,Chaayos,Eating out,231.00
+16-11-2026,Swiggy,Food delivery,496.00
+16-11-2026,Bharath Tea Stall,Eating out,40.00
+16-11-2026,Bmrcl Namma Metro,Travel,54.00
+16-11-2026,Adyar Ananda Bhavan A2B,Eating out,498.00
+16-11-2026,Bharath Tea Stall,Eating out,35.00
+17-11-2026,Swiggy,Food delivery,443.00
+17-11-2026,Zomato Ltd,Food delivery,459.00
+17-11-2026,Rapido,Travel,165.00
+17-11-2026,Bharath Tea Stall,Eating out,25.00
+18-11-2026,Netflix,Entertainment,199.00
+18-11-2026,Bharath Tea Stall,Eating out,15.00
+18-11-2026,Swiggy,Food delivery,214.00
+18-11-2026,Sri Balaji Provision Store,Groceries,349.00
+18-11-2026,Bharath Tea Stall,Eating out,12.00
+19-11-2026,Bigbasket,Groceries,2362.00
+19-11-2026,Flipkart,Shopping,2019.00
+19-11-2026,Ola Cabs,Travel,394.00
+19-11-2026,Zepto Marketplace,Groceries,341.00
+19-11-2026,Mtr Restaurant,Eating out,765.00
+19-11-2026,Zepto Marketplace,Groceries,189.00
+19-11-2026,Manjunath Vegetables,Groceries,185.00
+20-11-2026,Rapido,Travel,44.00
+20-11-2026,Bharath Tea Stall,Eating out,30.00
+20-11-2026,Rapido,Travel,125.00
+20-11-2026,Bmrcl Namma Metro,Travel,30.00
+21-11-2026,Hp Petrol Pump Hsr,Fuel,600.00
+21-11-2026,Blinkit,Groceries,165.00
+21-11-2026,Rapido,Travel,80.00
+21-11-2026,Rapido,Travel,96.00
+21-11-2026,Blinkit,Groceries,377.00
+21-11-2026,Bmrcl Namma Metro,Travel,30.00
+21-11-2026,Swiggy,Food delivery,155.00
+21-11-2026,Bookmyshow,Entertainment,886.00
+21-11-2026,Zomato Ltd,Food delivery,490.00
+22-11-2026,Flipkart,Shopping,2496.00
+22-11-2026,Zepto Marketplace,Groceries,338.00
+22-11-2026,Avenue Supermarts Dmart,Groceries,2861.00
+22-11-2026,Spotify India,Entertainment,119.00
+22-11-2026,Blinkit,Groceries,382.00
+22-11-2026,Bmrcl Namma Metro,Travel,60.00
+23-11-2026,Amazon Pay,Shopping,746.00
+23-11-2026,Rapido,Travel,135.00
+23-11-2026,Zomato Ltd,Food delivery,175.00
+23-11-2026,Manjunath Vegetables,Groceries,211.00
+23-11-2026,Manjunath Vegetables,Groceries,87.00
+24-11-2026,Blinkit,Groceries,431.00
+24-11-2026,Bharath Tea Stall,Eating out,40.00
+24-11-2026,Bharath Tea Stall,Eating out,12.00
+25-11-2026,Chaayos,Eating out,575.00
+25-11-2026,Bmrcl Namma Metro,Travel,30.00
+25-11-2026,Zomato Ltd,Food delivery,413.00
+25-11-2026,Bmrcl Namma Metro,Travel,48.00
+26-11-2026,Rapido,Travel,53.00
+26-11-2026,Adyar Ananda Bhavan A2B,Eating out,749.00
+26-11-2026,Bmrcl Namma Metro,Travel,35.00
+26-11-2026,Bmrcl Namma Metro,Travel,30.00
+26-11-2026,Bharath Tea Stall,Eating out,12.00
+27-11-2026,Rapido,Travel,63.00
+27-11-2026,Sri Balaji Provision Store,Groceries,109.00
+27-11-2026,Swiggy,Food delivery,533.00
+27-11-2026,Sri Balaji Provision Store,Groceries,184.00
+27-11-2026,Rapido,Travel,120.00
+27-11-2026,Swiggy,Food delivery,496.00
+27-11-2026,Zepto Marketplace,Groceries,312.00
+27-11-2026,Bharath Tea Stall,Eating out,25.00
+27-11-2026,Rapido,Travel,63.00
+28-11-2026,Bharath Tea Stall,Eating out,40.00
+28-11-2026,Rapido,Travel,141.00
+28-11-2026,Manjunath Vegetables,Groceries,135.00
+28-11-2026,Blinkit,Groceries,289.00
+28-11-2026,Manjunath Vegetables,Groceries,82.00
+29-11-2026,Swiggy,Food delivery,191.00
+29-11-2026,Sri Balaji Provision Store,Groceries,191.00
+29-11-2026,Bmrcl Namma Metro,Travel,42.00
+29-11-2026,Swiggy,Food delivery,211.00
+29-11-2026,Blinkit,Groceries,428.00
+29-11-2026,Bmrcl Namma Metro,Travel,60.00
+29-11-2026,Bharath Tea Stall,Eating out,35.00
+29-11-2026,Swiggy,Food delivery,239.00
+29-11-2026,Bmrcl Namma Metro,Travel,42.00
+29-11-2026,Bmrcl Namma Metro,Travel,60.00
+29-11-2026,Bmrcl Namma Metro,Travel,54.00
+29-11-2026,Manjunath Vegetables,Groceries,171.00
+29-11-2026,Manjunath Vegetables,Groceries,151.00
+30-11-2026,Bmrcl Namma Metro,Travel,60.00
+30-11-2026,Apollo Pharmacy,Health and fitness,832.00
+30-11-2026,Bharath Tea Stall,Eating out,40.00
+30-11-2026,Bharath Tea Stall,Eating out,20.00
+30-11-2026,Sri Balaji Provision Store,Groceries,363.00

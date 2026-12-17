@@ -1,0 +1,86 @@
+UPI Expense Report: September 2026
+==================================
+Money received:   Rs 99,122
+Spent by UPI:     Rs 70,422 in 191 payments
+
+Spending by category
+  Rent                Rs 16,500  ##############################  23%
+  Groceries           Rs 11,448  #####################           16%
+  Food delivery       Rs 7,670   ##############                  11%
+  Uncategorised       Rs 6,150   ###########                     9%
+  Shopping            Rs 5,836   ###########                     8%
+  Travel              Rs 5,697   ##########                      8%
+  Investments         Rs 5,000   #########                       7%
+  Eating out          Rs 4,237   ########                        6%
+  Bills and recharge  Rs 2,915   #####                           4%
+  Health and fitness  Rs 2,664   #####                           4%
+  Entertainment       Rs 1,205   ##                              2%
+  Fuel                Rs 1,100   ##                              2%
+
+Budgets: every category is within its budget
+
+Biggest payment:  Rs 16,500 to Ramesh Kumar on 02-09-2026
+Most frequent:    Bharath Tea Stall, 37 payments
+Small payments:   88 payments under Rs 100 added up to Rs 3,844
+No category:      Saroja Devi (1), Vikram Reddy (1), Arjun Nair (1), Priya Sharma (1)
+
+UPI Expense Report: October 2026
+================================
+Money received:   Rs 101,313
+Spent by UPI:     Rs 91,326 in 203 payments
+
+Spending by category
+  Rent                Rs 16,500  ##############################  18%
+  Shopping            Rs 16,274  ##############################  18%
+  Groceries           Rs 13,901  #########################       15%
+  Food delivery       Rs 11,459  #####################           13%
+  Travel              Rs 8,826   ################                10%
+  Uncategorised       Rs 7,550   ##############                  8%
+  Investments         Rs 5,000   #########                       5%
+  Eating out          Rs 4,472   ########                        5%
+  Bills and recharge  Rs 3,174   ######                          3%
+  Health and fitness  Rs 2,300   ####                            3%
+  Fuel                Rs 1,200   ##                              1%
+  Entertainment       Rs 670     #                               1%
+
+Warning: Food delivery is Rs 2,459 over its budget of Rs 9,000
+Warning: Travel is Rs 826 over its budget of Rs 8,000
+Warning: Shopping is Rs 8,274 over its budget of Rs 8,000
+
+Biggest payment:  Rs 16,500 to Ramesh Kumar on 02-10-2026
+Most frequent:    Bharath Tea Stall, 38 payments
+Small payments:   81 payments under Rs 100 added up to Rs 3,204
+No category:      Saroja Devi (1), Priya Sharma (1), Arjun Nair (1), Vikram Reddy (1)
+
+UPI Expense Report: November 2026
+=================================
+Money received:   Rs 99,048
+Spent by UPI:     Rs 84,263 in 193 payments
+
+Spending by category
+  Rent                Rs 16,500  ##############################  20%
+  Groceries           Rs 14,447  ##########################      17%
+  Food delivery       Rs 9,313   #################               11%
+  Shopping            Rs 7,928   ##############                  9%
+  Travel              Rs 7,788   ##############                  9%
+  Eating out          Rs 6,833   ############                    8%
+  Uncategorised       Rs 6,750   ############                    8%
+  Investments         Rs 5,000   #########                       6%
+  Health and fitness  Rs 3,126   ######                          4%
+  Bills and recharge  Rs 3,041   ######                          4%
+  Entertainment       Rs 1,837   ###                             2%
+  Fuel                Rs 1,700   ###                             2%
+
+Warning: Food delivery is Rs 313 over its budget of Rs 9,000
+Warning: Groceries is Rs 447 over its budget of Rs 14,000
+
+Biggest payment:  Rs 16,500 to Ramesh Kumar on 02-11-2026
+Most frequent:    Bharath Tea Stall, 38 payments
+Small payments:   74 payments under Rs 100 added up to Rs 3,047
+No category:      Vikram Reddy (1), Saroja Devi (1), Sneha Iyer (1), Arjun Nair (1)
+
+All months
+==========
+  September 2026  Rs 70,422  #######################
+  October 2026    Rs 91,326  ##############################
+  November 2026   Rs 84,263  ############################
